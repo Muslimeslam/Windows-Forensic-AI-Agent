@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "OneDrive domain present in browser-related registry value",
+        "description": "The default value of Software\\Microsoft\\Internet Explorer\\FlipAhead\\SupportWhenSecure in NTUSER-WIN10.DAT contains a list of website domains, including onedrive.live.com. This establishes the presence of the domain in the registry data but does not prove that the user visited the website, signed in, or executed OneDrive.",
+        "source_file": "data/working/registry/NTUSER-WIN10.DAT",
+        "source_row": "Software\\Microsoft\\Internet Explorer\\FlipAhead\\SupportWhenSecure (default value)",
+        "confidence": "Low",
+        "created_at": "2026-12-08T01:07:07.390578+00:00"
+    },
+    {
+        "id": 2,
+        "title": "OneDrive executable recorded in Prefetch",
+        "description": "ONEDRIVE.EXE has a Prefetch record showing a run count of 2 and a last run time of 2015-05-14 22:11:05. This supports Windows-recorded execution-related activity but does not establish successful application operation or user intent.",
+        "source_file": "output/pecmd_python/20261208010008_PECmd_Output.csv",
+        "source_row": "ONEDRIVE.EXE-7E152375.pf",
+        "confidence": "Medium",
+        "created_at": "2026-12-08T16:13:41.417500+00:00"
+    },
+    {
+        "id": 3,
+        "title": "Internet Explorer TypedURLs records",
+        "description": "The NTUSER-WIN10.DAT UserActivity output contains TypedURLs entries for catnews.com, spotify.com, pintrest.com, webmail.student.greendale.xyz, and a Microsoft redirect URL. The entries include timestamps for the first four URLs. These records indicate URLs stored in the Internet Explorer TypedURLs artifact but do not prove successful page loading or the identity of the person who entered them.",
+        "source_file": "output/recmd_useractivity/20261208010826_RECmd_Batch_UserActivity_Output.csv",
+        "source_row": "Internet Explorer TypedURLs: url1 through url5",
+        "confidence": "Medium",
+        "created_at": "2026-12-08T16:13:41.418504+00:00"
+    },
+    {
+        "id": 4,
+        "title": "Internet Explorer OpenSave MRU references image files",
+        "description": "The NTUSER-WIN10.DAT UserActivity output contains ComDlg32 OpenSavePidlMRU references to ash.png and ash_0.png in the Pictures library context, with an associated timestamp for ash_0.png. This supports file-dialog interaction involving these names but does not prove successful saving, modification, or execution.",
+        "source_file": "output/recmd_useractivity/20261208010826_RECmd_Batch_UserActivity_Output.csv",
+        "source_row": "ComDlg32\\OpenSavePidlMRU",
+        "confidence": "Medium",
+        "created_at": "2026-12-08T16:13:41.419508+00:00"
+    }
+]
